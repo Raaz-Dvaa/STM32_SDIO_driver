@@ -1,0 +1,16 @@
+core_cm4.h:1452:22:NVIC_EnableIRQ	16	static
+SDIO.c:9:6:DMA2_Stream6_IRQHandler	4	static
+SDIO.c:18:6:DMA2_Stream6_Init_TX	16	static
+SDIO.c:43:6:SDIO_init	4	static
+SDIO.c:93:6:SDIO_PrintSTA	16	static
+SDIO.c:102:6:SDIO_PrintResponse	16	static
+SDIO.c:111:6:UART_SendHex32	16	static
+SDIO.c:119:5:SDIO_WaitCmd	16	static
+SDIO.c:140:6:SDIO_SendCMD0	16	static
+SDIO.c:155:6:SDIO_SendCMD8	16	static
+SDIO.c:172:10:SDIO_SendCMD	16	static
+SDIO.c:190:5:SDIO_InitCard	16	static
+SDIO.c:260:5:SDIO_ReadBlock	24	static
+SDIO.c:306:5:SDIO_WriteBlock	24	static
+SDIO.c:347:5:SDIO_WriteBlock_DMA_IT	24	static
+SDIO.c:402:10:SDIO_GetSectorCount	40	static

@@ -1,0 +1,2 @@
+interrupt.c:5:6:DMA2_Stream3_IRQHandler	4	static
+interrupt.c:16:6:DMA2_Stream6_IRQHandler	4	static

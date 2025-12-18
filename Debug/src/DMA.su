@@ -1,0 +1,4 @@
+core_cm4.h:1452:22:NVIC_EnableIRQ	16	static
+DMA.c:7:6:SDIO_DMA_Init	8	static
+DMA.c:28:6:SDIO_ReadBlock_DMA_Start	24	static
+DMA.c:48:6:SDIO_WriteBlock_DMA_Start	24	static

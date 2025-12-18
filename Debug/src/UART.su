@@ -1,0 +1,6 @@
+UART.c:4:6:UART_Init	4	static
+UART.c:16:6:UART_SendByte	16	static
+UART.c:21:6:UART_SendChar	16	static
+UART.c:27:6:UART_SendString	16	static
+UART.c:34:6:UART_SendUInt	32	static
+UART.c:52:6:delay_MS	24	static
